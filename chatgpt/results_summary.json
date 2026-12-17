@@ -1,0 +1,1643 @@
+{
+  "seed": 461,
+  "positive_label": 1,
+  "cv_folds": 5,
+  "refit_metric": "f1",
+  "curve_validation_fraction_of_training": 0.2,
+  "splits": {
+    "79/21": {
+      "n_train": 606,
+      "n_test": 162,
+      "positive_train": 211,
+      "positive_test": 57,
+      "curve_train": 484,
+      "curve_validation": 122,
+      "models": {
+        "forest_default": {
+          "f1": 0.5567010309278351,
+          "recall": 0.47368421052631576,
+          "confusion_counts": {
+            "tn": 92,
+            "fp": 13,
+            "fn": 30,
+            "tp": 27
+          },
+          "accuracy": 0.7345679012345679,
+          "balanced_accuracy": 0.674937343358396,
+          "specificity": 0.8761904761904762,
+          "precision": 0.675,
+          "roc_auc": 0.7948203842940685,
+          "average_precision": 0.6674206410413956,
+          "mcc": 0.3874669721474531,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 87,
+                "missing": 5,
+                "mean": 106.75862068965517,
+                "median": 106.0
+              },
+              "BMI": {
+                "observed": 87,
+                "missing": 5,
+                "mean": 29.813793103448273,
+                "median": 28.1
+              },
+              "Age": {
+                "observed": 92,
+                "missing": 0,
+                "mean": 28.41304347826087,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 158.69230769230768,
+                "median": 164.0
+              },
+              "BMI": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 32.90769230769231,
+                "median": 31.3
+              },
+              "Age": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 40.46153846153846,
+                "median": 37.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 28,
+                "missing": 2,
+                "mean": 120.07142857142857,
+                "median": 119.0
+              },
+              "BMI": {
+                "observed": 27,
+                "missing": 3,
+                "mean": 32.34444444444444,
+                "median": 32.5
+              },
+              "Age": {
+                "observed": 30,
+                "missing": 0,
+                "mean": 32.833333333333336,
+                "median": 30.5
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 163.57692307692307,
+                "median": 167.0
+              },
+              "BMI": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 38.56923076923077,
+                "median": 36.65
+              },
+              "Age": {
+                "observed": 27,
+                "missing": 0,
+                "mean": 36.44444444444444,
+                "median": 33.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2578327776018503
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.14771796745237875
+            },
+            {
+              "feature": "Age",
+              "importance": 0.1390306427092394
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.11683485660644559
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.07985292214591676
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.07581935310763808
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.06756057487156121
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.06753949602075111
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.01160447342635545
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.011578059669860691
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.008612132314808367
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.0074707584313310205
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.003969563166190313
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.003616605674990726
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.000959816800682306
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            }
+          ]
+        },
+        "forest_tuned": {
+          "f1": 0.5567010309278351,
+          "recall": 0.47368421052631576,
+          "confusion_counts": {
+            "tn": 92,
+            "fp": 13,
+            "fn": 30,
+            "tp": 27
+          },
+          "accuracy": 0.7345679012345679,
+          "balanced_accuracy": 0.674937343358396,
+          "specificity": 0.8761904761904762,
+          "precision": 0.675,
+          "roc_auc": 0.7936507936507936,
+          "average_precision": 0.6673045679159226,
+          "mcc": 0.3874669721474531,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 87,
+                "missing": 5,
+                "mean": 106.75862068965517,
+                "median": 106.0
+              },
+              "BMI": {
+                "observed": 87,
+                "missing": 5,
+                "mean": 29.813793103448273,
+                "median": 28.1
+              },
+              "Age": {
+                "observed": 92,
+                "missing": 0,
+                "mean": 28.41304347826087,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 158.69230769230768,
+                "median": 164.0
+              },
+              "BMI": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 32.90769230769231,
+                "median": 31.3
+              },
+              "Age": {
+                "observed": 13,
+                "missing": 0,
+                "mean": 40.46153846153846,
+                "median": 37.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 28,
+                "missing": 2,
+                "mean": 120.07142857142857,
+                "median": 119.0
+              },
+              "BMI": {
+                "observed": 27,
+                "missing": 3,
+                "mean": 32.34444444444444,
+                "median": 32.5
+              },
+              "Age": {
+                "observed": 30,
+                "missing": 0,
+                "mean": 32.833333333333336,
+                "median": 30.5
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 163.57692307692307,
+                "median": 167.0
+              },
+              "BMI": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 38.56923076923077,
+                "median": 36.65
+              },
+              "Age": {
+                "observed": 27,
+                "missing": 0,
+                "mean": 36.44444444444444,
+                "median": 33.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2609803057010095
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.14808482336092407
+            },
+            {
+              "feature": "Age",
+              "importance": 0.1406667083955
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.1189634883196968
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.07872285492585249
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.07424890747045344
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.06694924610465598
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.06443157198325423
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.011335428602561405
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.010530076146085313
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.009027800382456992
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.0072314814557225705
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.003855558159507254
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0036921046435520752
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.001279644348768038
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            }
+          ],
+          "best_params": {
+            "model__max_depth": null,
+            "model__min_samples_leaf": 1,
+            "model__n_estimators": 200
+          },
+          "best_cv_mean": {
+            "f1": 0.6528561665113389,
+            "recall": 0.6117386489479513
+          }
+        },
+        "xgboost_default": {
+          "f1": 0.5714285714285714,
+          "recall": 0.5263157894736842,
+          "log_loss": 0.8472489638006704,
+          "confusion_counts": {
+            "tn": 87,
+            "fp": 18,
+            "fn": 27,
+            "tp": 30
+          },
+          "accuracy": 0.7222222222222222,
+          "balanced_accuracy": 0.6774436090225564,
+          "specificity": 0.8285714285714286,
+          "precision": 0.625,
+          "roc_auc": 0.7647451963241436,
+          "average_precision": 0.6597110283219983,
+          "mcc": 0.37114993658278544,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 84,
+                "missing": 3,
+                "mean": 106.4047619047619,
+                "median": 105.5
+              },
+              "BMI": {
+                "observed": 82,
+                "missing": 5,
+                "mean": 29.608536585365854,
+                "median": 27.85
+              },
+              "Age": {
+                "observed": 87,
+                "missing": 0,
+                "mean": 27.873563218390803,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 16,
+                "missing": 2,
+                "mean": 150.8125,
+                "median": 154.0
+              },
+              "BMI": {
+                "observed": 18,
+                "missing": 0,
+                "mean": 32.983333333333334,
+                "median": 32.05
+              },
+              "Age": {
+                "observed": 18,
+                "missing": 0,
+                "mean": 39.72222222222222,
+                "median": 36.5
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 25,
+                "missing": 2,
+                "mean": 119.0,
+                "median": 115.0
+              },
+              "BMI": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 33.176923076923075,
+                "median": 33.45
+              },
+              "Age": {
+                "observed": 27,
+                "missing": 0,
+                "mean": 32.51851851851852,
+                "median": 30.0
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 29,
+                "missing": 1,
+                "mean": 160.0,
+                "median": 163.0
+              },
+              "BMI": {
+                "observed": 27,
+                "missing": 3,
+                "mean": 37.53703703703704,
+                "median": 36.1
+              },
+              "Age": {
+                "observed": 30,
+                "missing": 0,
+                "mean": 36.36666666666667,
+                "median": 33.5
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.21082395315170288
+            },
+            {
+              "feature": "Age",
+              "importance": 0.11669093370437622
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.11131010949611664
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.08760876208543777
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.07516051083803177
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.06964033097028732
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.06251210719347
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.06091422215104103
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.059360235929489136
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.053305063396692276
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.05299225449562073
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.03968150541186333
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0
+            }
+          ]
+        },
+        "xgboost_tuned": {
+          "f1": 0.5882352941176471,
+          "recall": 0.5263157894736842,
+          "log_loss": 0.5188044403332599,
+          "confusion_counts": {
+            "tn": 90,
+            "fp": 15,
+            "fn": 27,
+            "tp": 30
+          },
+          "accuracy": 0.7407407407407407,
+          "balanced_accuracy": 0.6917293233082706,
+          "specificity": 0.8571428571428571,
+          "precision": 0.6666666666666666,
+          "roc_auc": 0.8046783625730994,
+          "average_precision": 0.6828760186112799,
+          "mcc": 0.4088381597072995,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 86,
+                "missing": 4,
+                "mean": 106.25581395348837,
+                "median": 105.5
+              },
+              "BMI": {
+                "observed": 85,
+                "missing": 5,
+                "mean": 29.91176470588235,
+                "median": 28.7
+              },
+              "Age": {
+                "observed": 90,
+                "missing": 0,
+                "mean": 27.733333333333334,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 14,
+                "missing": 1,
+                "mean": 158.07142857142858,
+                "median": 159.0
+              },
+              "BMI": {
+                "observed": 15,
+                "missing": 0,
+                "mean": 31.94,
+                "median": 31.2
+              },
+              "Age": {
+                "observed": 15,
+                "missing": 0,
+                "mean": 42.93333333333333,
+                "median": 37.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 119.38461538461539,
+                "median": 116.0
+              },
+              "BMI": {
+                "observed": 26,
+                "missing": 1,
+                "mean": 32.85,
+                "median": 32.9
+              },
+              "Age": {
+                "observed": 27,
+                "missing": 0,
+                "mean": 31.962962962962962,
+                "median": 29.0
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 28,
+                "missing": 2,
+                "mean": 161.10714285714286,
+                "median": 163.5
+              },
+              "BMI": {
+                "observed": 27,
+                "missing": 3,
+                "mean": 37.851851851851855,
+                "median": 36.1
+              },
+              "Age": {
+                "observed": 30,
+                "missing": 0,
+                "mean": 36.86666666666667,
+                "median": 34.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2852921187877655
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.14147263765335083
+            },
+            {
+              "feature": "Age",
+              "importance": 0.12296826392412186
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.08714659512042999
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.07984548807144165
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.062158238142728806
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.057645149528980255
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.056328415870666504
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.04919876530766487
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.04705502837896347
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.010889344848692417
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0
+            }
+          ],
+          "best_params": {
+            "model__learning_rate": 0.05,
+            "model__max_depth": 3,
+            "model__n_estimators": 100
+          },
+          "best_cv_mean": {
+            "f1": 0.6548104183759614,
+            "recall": 0.6162790697674418,
+            "log_loss": 0.4681851482924794
+          }
+        }
+      },
+      "curves": {
+        "forest": [
+          {
+            "n_estimators": 10,
+            "train": {
+              "f1": 0.9820359281437125,
+              "recall": 0.9704142011834319
+            },
+            "validation": {
+              "f1": 0.5974025974025974,
+              "recall": 0.5476190476190477
+            }
+          },
+          {
+            "n_estimators": 25,
+            "train": {
+              "f1": 0.9940828402366864,
+              "recall": 0.9940828402366864
+            },
+            "validation": {
+              "f1": 0.7126436781609196,
+              "recall": 0.7380952380952381
+            }
+          },
+          {
+            "n_estimators": 50,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.7415730337078652,
+              "recall": 0.7857142857142857
+            }
+          },
+          {
+            "n_estimators": 100,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.7472527472527473,
+              "recall": 0.8095238095238095
+            }
+          },
+          {
+            "n_estimators": 200,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.6966292134831461,
+              "recall": 0.7380952380952381
+            }
+          }
+        ],
+        "xgboost": [
+          {
+            "n_estimators": 10,
+            "train": {
+              "f1": 0.8848484848484849,
+              "recall": 0.863905325443787,
+              "log_loss": 0.25353634601483527
+            },
+            "validation": {
+              "f1": 0.6593406593406593,
+              "recall": 0.7142857142857143,
+              "log_loss": 0.5460345785253027
+            }
+          },
+          {
+            "n_estimators": 25,
+            "train": {
+              "f1": 0.9940476190476191,
+              "recall": 0.9881656804733728,
+              "log_loss": 0.1273004584960532
+            },
+            "validation": {
+              "f1": 0.6444444444444445,
+              "recall": 0.6904761904761905,
+              "log_loss": 0.6228515851545827
+            }
+          },
+          {
+            "n_estimators": 50,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.0613741316883519
+            },
+            "validation": {
+              "f1": 0.6521739130434783,
+              "recall": 0.7142857142857143,
+              "log_loss": 0.7012097928153547
+            }
+          },
+          {
+            "n_estimators": 100,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.029222135133552474
+            },
+            "validation": {
+              "f1": 0.6382978723404256,
+              "recall": 0.7142857142857143,
+              "log_loss": 0.8094842264986732
+            }
+          },
+          {
+            "n_estimators": 200,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.016904680083077914
+            },
+            "validation": {
+              "f1": 0.6666666666666666,
+              "recall": 0.7619047619047619,
+              "log_loss": 0.8842251826418077
+            }
+          }
+        ]
+      }
+    },
+    "65/35": {
+      "n_train": 499,
+      "n_test": 269,
+      "positive_train": 174,
+      "positive_test": 94,
+      "curve_train": 399,
+      "curve_validation": 100,
+      "models": {
+        "forest_default": {
+          "f1": 0.6153846153846154,
+          "recall": 0.5957446808510638,
+          "confusion_counts": {
+            "tn": 143,
+            "fp": 32,
+            "fn": 38,
+            "tp": 56
+          },
+          "accuracy": 0.7397769516728625,
+          "balanced_accuracy": 0.7064437689969605,
+          "specificity": 0.8171428571428572,
+          "precision": 0.6363636363636364,
+          "roc_auc": 0.7961094224924012,
+          "average_precision": 0.6674844147672047,
+          "mcc": 0.4195986696529253,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 135,
+                "missing": 8,
+                "mean": 105.6962962962963,
+                "median": 102.0
+              },
+              "BMI": {
+                "observed": 135,
+                "missing": 8,
+                "mean": 29.34740740740741,
+                "median": 28.0
+              },
+              "Age": {
+                "observed": 143,
+                "missing": 0,
+                "mean": 29.65034965034965,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 32,
+                "missing": 0,
+                "mean": 146.65625,
+                "median": 149.0
+              },
+              "BMI": {
+                "observed": 32,
+                "missing": 0,
+                "mean": 36.325,
+                "median": 34.650000000000006
+              },
+              "Age": {
+                "observed": 31,
+                "missing": 1,
+                "mean": 36.67741935483871,
+                "median": 34.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 34,
+                "missing": 4,
+                "mean": 117.0,
+                "median": 112.0
+              },
+              "BMI": {
+                "observed": 36,
+                "missing": 2,
+                "mean": 32.78611111111111,
+                "median": 32.7
+              },
+              "Age": {
+                "observed": 38,
+                "missing": 0,
+                "mean": 33.89473684210526,
+                "median": 32.5
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 54,
+                "missing": 2,
+                "mean": 162.05555555555554,
+                "median": 163.5
+              },
+              "BMI": {
+                "observed": 52,
+                "missing": 4,
+                "mean": 37.573076923076925,
+                "median": 36.0
+              },
+              "Age": {
+                "observed": 56,
+                "missing": 0,
+                "mean": 37.232142857142854,
+                "median": 35.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2609925570585981
+            },
+            {
+              "feature": "Age",
+              "importance": 0.14164109819017226
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.13274263363057565
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.13126186385373534
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.07785628540456578
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.0770925453339378
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.06771682564389228
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.06647209773243916
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.011706901353793306
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.009496348763723565
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.008611667903216665
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.006495669359573162
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.004366404953352906
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0029233847824564575
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0006237160359675802
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            }
+          ]
+        },
+        "forest_tuned": {
+          "f1": 0.5934065934065934,
+          "recall": 0.574468085106383,
+          "confusion_counts": {
+            "tn": 141,
+            "fp": 34,
+            "fn": 40,
+            "tp": 54
+          },
+          "accuracy": 0.724907063197026,
+          "balanced_accuracy": 0.6900911854103344,
+          "specificity": 0.8057142857142857,
+          "precision": 0.6136363636363636,
+          "roc_auc": 0.7975075987841945,
+          "average_precision": 0.662468974521813,
+          "mcc": 0.3863619081285917,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 135,
+                "missing": 6,
+                "mean": 105.00740740740741,
+                "median": 102.0
+              },
+              "BMI": {
+                "observed": 133,
+                "missing": 8,
+                "mean": 29.393233082706768,
+                "median": 28.0
+              },
+              "Age": {
+                "observed": 141,
+                "missing": 0,
+                "mean": 29.46099290780142,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 32,
+                "missing": 2,
+                "mean": 149.5625,
+                "median": 151.0
+              },
+              "BMI": {
+                "observed": 34,
+                "missing": 0,
+                "mean": 35.73529411764706,
+                "median": 34.0
+              },
+              "Age": {
+                "observed": 33,
+                "missing": 1,
+                "mean": 37.06060606060606,
+                "median": 35.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 36,
+                "missing": 4,
+                "mean": 116.52777777777777,
+                "median": 112.0
+              },
+              "BMI": {
+                "observed": 38,
+                "missing": 2,
+                "mean": 33.31842105263158,
+                "median": 32.9
+              },
+              "Age": {
+                "observed": 40,
+                "missing": 0,
+                "mean": 34.05,
+                "median": 32.5
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 52,
+                "missing": 2,
+                "mean": 164.1153846153846,
+                "median": 165.5
+              },
+              "BMI": {
+                "observed": 50,
+                "missing": 4,
+                "mean": 37.36000000000001,
+                "median": 36.0
+              },
+              "Age": {
+                "observed": 54,
+                "missing": 0,
+                "mean": 37.24074074074074,
+                "median": 35.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2687895707848633
+            },
+            {
+              "feature": "Age",
+              "importance": 0.14303942055881233
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.13407512999007795
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.13110238102155095
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.07592027916921924
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.07540774481791156
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.06342095986966123
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.06340607079731603
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.010779947620316704
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.010411528813707684
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.009366021791917938
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.005939876268915667
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.0042888697687550326
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.003314487429598403
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0007377112973760671
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            }
+          ],
+          "best_params": {
+            "model__max_depth": null,
+            "model__min_samples_leaf": 1,
+            "model__n_estimators": 200
+          },
+          "best_cv_mean": {
+            "f1": 0.6667047803228966,
+            "recall": 0.6208403361344537
+          }
+        },
+        "xgboost_default": {
+          "f1": 0.6270270270270271,
+          "recall": 0.6170212765957447,
+          "log_loss": 0.7980580723338762,
+          "confusion_counts": {
+            "tn": 142,
+            "fp": 33,
+            "fn": 36,
+            "tp": 58
+          },
+          "accuracy": 0.7434944237918215,
+          "balanced_accuracy": 0.7142249240121581,
+          "specificity": 0.8114285714285714,
+          "precision": 0.6373626373626373,
+          "roc_auc": 0.7834042553191489,
+          "average_precision": 0.6752028848722949,
+          "mcc": 0.4317697845638233,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 135,
+                "missing": 7,
+                "mean": 105.57037037037037,
+                "median": 102.0
+              },
+              "BMI": {
+                "observed": 134,
+                "missing": 8,
+                "mean": 29.530597014925377,
+                "median": 28.7
+              },
+              "Age": {
+                "observed": 142,
+                "missing": 0,
+                "mean": 29.640845070422536,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 32,
+                "missing": 1,
+                "mean": 147.1875,
+                "median": 149.0
+              },
+              "BMI": {
+                "observed": 33,
+                "missing": 0,
+                "mean": 35.36969696969697,
+                "median": 34.2
+              },
+              "Age": {
+                "observed": 32,
+                "missing": 1,
+                "mean": 36.5,
+                "median": 34.0
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 32,
+                "missing": 4,
+                "mean": 118.0,
+                "median": 112.0
+              },
+              "BMI": {
+                "observed": 36,
+                "missing": 0,
+                "mean": 33.85277777777778,
+                "median": 33.45
+              },
+              "Age": {
+                "observed": 36,
+                "missing": 0,
+                "mean": 33.638888888888886,
+                "median": 31.0
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 56,
+                "missing": 2,
+                "mean": 159.875,
+                "median": 162.5
+              },
+              "BMI": {
+                "observed": 52,
+                "missing": 6,
+                "mean": 36.83461538461539,
+                "median": 35.8
+              },
+              "Age": {
+                "observed": 58,
+                "missing": 0,
+                "mean": 37.275862068965516,
+                "median": 35.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.2386462688446045
+            },
+            {
+              "feature": "Age",
+              "importance": 0.10550032556056976
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.10101467370986938
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.08667405694723129
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.08593310415744781
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.08455052226781845
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.08423104137182236
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.06358235329389572
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.06344094127416611
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.04592674970626831
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.040499936789274216
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0
+            }
+          ]
+        },
+        "xgboost_tuned": {
+          "f1": 0.6113989637305699,
+          "recall": 0.6276595744680851,
+          "log_loss": 0.5304910516358016,
+          "confusion_counts": {
+            "tn": 135,
+            "fp": 40,
+            "fn": 35,
+            "tp": 59
+          },
+          "accuracy": 0.7211895910780669,
+          "balanced_accuracy": 0.6995440729483282,
+          "specificity": 0.7714285714285715,
+          "precision": 0.5959595959595959,
+          "roc_auc": 0.8064437689969605,
+          "average_precision": 0.6956882146403814,
+          "mcc": 0.3945569713903184,
+          "feature_summaries_by_confusion_group": {
+            "tn": {
+              "Glucose": {
+                "observed": 129,
+                "missing": 6,
+                "mean": 104.44186046511628,
+                "median": 101.0
+              },
+              "BMI": {
+                "observed": 127,
+                "missing": 8,
+                "mean": 29.099212598425193,
+                "median": 27.6
+              },
+              "Age": {
+                "observed": 134,
+                "missing": 1,
+                "mean": 28.917910447761194,
+                "median": 25.0
+              }
+            },
+            "fp": {
+              "Glucose": {
+                "observed": 38,
+                "missing": 2,
+                "mean": 144.44736842105263,
+                "median": 140.5
+              },
+              "BMI": {
+                "observed": 40,
+                "missing": 0,
+                "mean": 35.7175,
+                "median": 34.0
+              },
+              "Age": {
+                "observed": 40,
+                "missing": 0,
+                "mean": 37.55,
+                "median": 34.5
+              }
+            },
+            "fn": {
+              "Glucose": {
+                "observed": 31,
+                "missing": 4,
+                "mean": 118.90322580645162,
+                "median": 112.0
+              },
+              "BMI": {
+                "observed": 34,
+                "missing": 1,
+                "mean": 33.21470588235294,
+                "median": 33.099999999999994
+              },
+              "Age": {
+                "observed": 35,
+                "missing": 0,
+                "mean": 32.02857142857143,
+                "median": 30.0
+              }
+            },
+            "tp": {
+              "Glucose": {
+                "observed": 57,
+                "missing": 2,
+                "mean": 158.64912280701753,
+                "median": 162.0
+              },
+              "BMI": {
+                "observed": 54,
+                "missing": 5,
+                "mean": 37.12592592592593,
+                "median": 35.8
+              },
+              "Age": {
+                "observed": 59,
+                "missing": 0,
+                "mean": 38.16949152542373,
+                "median": 36.0
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Glucose",
+              "importance": 0.29563888907432556
+            },
+            {
+              "feature": "BMI",
+              "importance": 0.12407125532627106
+            },
+            {
+              "feature": "Age",
+              "importance": 0.11811605095863342
+            },
+            {
+              "feature": "Pregnancies",
+              "importance": 0.08994822949171066
+            },
+            {
+              "feature": "Diabetes Pedigree",
+              "importance": 0.08113764971494675
+            },
+            {
+              "feature": "Skin Thickness",
+              "importance": 0.07186618447303772
+            },
+            {
+              "feature": "Insulin_missing",
+              "importance": 0.07162762433290482
+            },
+            {
+              "feature": "Insulin",
+              "importance": 0.06136135011911392
+            },
+            {
+              "feature": "Blood Pressure",
+              "importance": 0.0491439513862133
+            },
+            {
+              "feature": "Skin Thickness_missing",
+              "importance": 0.03708885610103607
+            },
+            {
+              "feature": "Pregnancies_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Glucose_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Blood Pressure_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "BMI_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Diabetes Pedigree_missing",
+              "importance": 0.0
+            },
+            {
+              "feature": "Age_missing",
+              "importance": 0.0
+            }
+          ],
+          "best_params": {
+            "model__learning_rate": 0.05,
+            "model__max_depth": 3,
+            "model__n_estimators": 200
+          },
+          "best_cv_mean": {
+            "f1": 0.6615370415393074,
+            "recall": 0.620672268907563,
+            "log_loss": 0.5033268406284416
+          }
+        }
+      },
+      "curves": {
+        "forest": [
+          {
+            "n_estimators": 10,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.5625,
+              "recall": 0.5142857142857142
+            }
+          },
+          {
+            "n_estimators": 25,
+            "train": {
+              "f1": 0.996415770609319,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.6229508196721312,
+              "recall": 0.5428571428571428
+            }
+          },
+          {
+            "n_estimators": 50,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.5862068965517241,
+              "recall": 0.4857142857142857
+            }
+          },
+          {
+            "n_estimators": 100,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.6101694915254238,
+              "recall": 0.5142857142857142
+            }
+          },
+          {
+            "n_estimators": 200,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0
+            },
+            "validation": {
+              "f1": 0.6101694915254238,
+              "recall": 0.5142857142857142
+            }
+          }
+        ],
+        "xgboost": [
+          {
+            "n_estimators": 10,
+            "train": {
+              "f1": 0.9144981412639405,
+              "recall": 0.8848920863309353,
+              "log_loss": 0.20623963398423528
+            },
+            "validation": {
+              "f1": 0.6206896551724138,
+              "recall": 0.5142857142857142,
+              "log_loss": 0.566029019278854
+            }
+          },
+          {
+            "n_estimators": 25,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.10199460268862019
+            },
+            "validation": {
+              "f1": 0.6101694915254238,
+              "recall": 0.5142857142857142,
+              "log_loss": 0.6562332970288638
+            }
+          },
+          {
+            "n_estimators": 50,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.04935084832206529
+            },
+            "validation": {
+              "f1": 0.6229508196721312,
+              "recall": 0.5428571428571428,
+              "log_loss": 0.7500792204267543
+            }
+          },
+          {
+            "n_estimators": 100,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.026541622469057335
+            },
+            "validation": {
+              "f1": 0.6349206349206349,
+              "recall": 0.5714285714285714,
+              "log_loss": 0.8219664467529441
+            }
+          },
+          {
+            "n_estimators": 200,
+            "train": {
+              "f1": 1.0,
+              "recall": 1.0,
+              "log_loss": 0.017157856088598055
+            },
+            "validation": {
+              "f1": 0.6363636363636364,
+              "recall": 0.6,
+              "log_loss": 0.8801676556206027
+            }
+          }
+        ]
+      }
+    }
+  }
+}
